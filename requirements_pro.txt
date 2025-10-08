@@ -1,0 +1,7 @@
+streamlit
+requests
+Pillow
+numpy
+opencv-python
+pandas
+sqlite3
